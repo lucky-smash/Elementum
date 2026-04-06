@@ -20,7 +20,7 @@ const Navbar: FC = () => {
         </div>
 
         {/* Nav Links */}
-        <ul className="hidden md:flex items-center space-x-10 text-sm text-black font-medium">
+        <ul className="hidden md:flex items-center space-x-10 text-sm text-black font-sans">
           <li><a href="#home" className="hover:text-gray-900 transition-colors">Home</a></li>
           <li><a href="#studio" className="hover:text-gray-900 transition-colors">Studio</a></li>
           <li><a href="#services" className="hover:text-gray-900 transition-colors">Services</a></li>
